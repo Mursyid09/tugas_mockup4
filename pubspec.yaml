@@ -1,0 +1,28 @@
+name: coffee_shop_app
+description: A coffee shop application
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  
+  # Tambahkan assets dengan path yang benar
+  assets:
+    - assets/images/
+    # Jika ingin spesifik file, gunakan:
+    # - assets/images/espresso.png
+    # - assets/images/cappuccino.png
+    # - assets/images/latte.png
